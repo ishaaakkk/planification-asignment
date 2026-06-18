@@ -1,6 +1,6 @@
 <div align="center">
-  <h1>🏨 AI Hotel Booking Planner</h1>
-  <p><strong>Intelligent State-Space Planning for Optimal Hotel Resource Allocation</strong></p>
+  <h1>🏨 Room Reservation Planner — PDDL</h1>
+  <p><strong>State-space planning for hotel room allocation using PDDL and Metric-FF</strong></p>
 </div>
 
 <p align="center">
@@ -15,7 +15,7 @@
 
 ## 📖 Descripción General
 
-Este proyecto consiste en un **sistema inteligente de asignación de reservas de hotel** que utiliza la planificación basada en el espacio de estados. Desarrollado enteramente en **PDDL (Planning Domain Definition Language)**, el sistema es procesado mediante el planificador **Metric-FF** para encontrar la solución matemática óptima a un complejo problema de logística y ocupación.
+Este proyecto consiste en un sistema de asignación de reservas de hotel basado en planificación por espacio de estados. Desarrollado enteramente en **PDDL (Planning Domain Definition Language)**, el sistema se procesa mediante el planificador **Metric-FF** para encontrar soluciones óptimas a problemas de logística y ocupación.
 
 El planificador no solo asigna a los huéspedes a sus habitaciones respetando restricciones estrictas (fechas, solapamientos, capacidades), sino que **optimiza una métrica de costes multidimensional**. El sistema evalúa continuamente si es más rentable descartar una reserva, sacrificar la preferencia de orientación del cliente, o abrir una nueva habitación, alcanzando el equilibrio perfecto según los pesos definidos.
 
@@ -96,9 +96,9 @@ cd FFfluentes/ext4
 
 ## 📖 General Description
 
-This project consists of an **intelligent hotel reservation allocation system** that leverages state-space planning. Developed entirely in **PDDL (Planning Domain Definition Language)**, the system is processed using the **Metric-FF** planner to find the optimal mathematical solution to a complex occupancy logistics problem.
+This project consists of a hotel reservation allocation system that uses state-space planning. Developed in **PDDL (Planning Domain Definition Language)**, the system is processed using the **Metric-FF** planner to find optimal solutions to occupancy and allocation problems.
 
-The planner does more than just assign guests to rooms without scheduling conflicts; it **optimizes a multi-dimensional cost metric**. The system continuously evaluates whether it is more profitable to reject a booking, ignore a client's room orientation preference, or open a closed room, finding the perfect balance based on predefined variable weights.
+The planner assigns guests to rooms without scheduling conflicts and can optimize multi-dimensional cost metrics. The system evaluates trade-offs such as rejecting a booking, relaxing orientation preferences, or opening additional rooms according to predefined weights.
 
 ## 🎯 AI & Programming Competencies
 
